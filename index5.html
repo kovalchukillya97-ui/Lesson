@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Пронумеровані блоки</title>
+    <link rel="stylesheet" href="style5.css">
+</head>
+<body>
+    <div id="container">
+        <button type="button">1</button>
+        <button type="button">2</button>
+        <button type="button">3</button>
+        <button type="button">4</button>
+        <button type="button">5</button>
+        <button type="button">6</button>
+        <button type="button">7</button>
+        <button type="button">8</button>
+        <button type="button">9</button>
+        <button type="button">10</button>
+    </div>
+    <script>
+        var buttons = document.querySelectorAll("#container > button");
+
+        buttons.forEach(function (button) {
+            button.addEventListener("click", function () {
+                button.classList.toggle("selected");
+            });
+        });
+    </script>
+</body>
+</html>

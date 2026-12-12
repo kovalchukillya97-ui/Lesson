@@ -1,0 +1,26 @@
+.item {
+    color: white;
+    background-color: #3e3e98;
+    padding: 10px;
+    height: 30px;
+    border-radius: 10px;
+}
+
+.item:hover {
+    background-color: #2563eb;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(60px, 1fr));
+    gap: 10px;
+}
+
+.item:first-child {
+    grid-column: span 2;
+    transition: grid-column 2s ease;
+}
+
+.item:first-child:hover {
+    grid-column: span 4;
+}

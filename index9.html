@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXUSTECH — магазин техніки</title>
+    <link rel="stylesheet" href="style8.css">
+</head>
+<body class="store-page">
+    <div class="announcement-bar">
+        <span>🚚 Безкоштовна доставка від 2000 ₴🌬️</span>
+        <span class="support-status">● Підтримка 24/7</span>
+    </div>
+
+    <header class="store-header">
+        <a class="store-logo" href="#home" aria-label="NEXUSTECH — на головну">
+            NEXUS<span>TECH.</span>
+        </a>
+        <form class="search-form" role="search">
+            <label class="visually-hidden" for="store-search">Пошук товарів</label>
+            <input id="store-search" type="search" placeholder="Пошук товарів...">
+            <button type="button" aria-label="Шукати">⌕</button>
+        </form>
+        <div class="store-actions" aria-label="Дії магазину">
+            <button type="button" aria-label="Обране">♡</button>
+            <button type="button" aria-label="Профіль">♙</button>
+            <button type="button" aria-label="Кошик">🛒</button>
+        </div>
+    </header>
+
+    <nav class="store-nav" aria-label="Головна навігація">
+        <span>Головна</span>
+        <span>Каталог</span>
+        <span>Акції</span>
+        <span>Бренди</span>
+        <span>Про нас</span>
+        <span>Контакти</span>
+    </nav>
+
+    <main id="home" class="store-main">
+        <section class="hero-layout" aria-label="Пропозиції магазину">
+            <article class="hero-card">
+                <div class="hero-copy">
+                    <p class="eyebrow">NEW COLLECTION 2026</p>
+                    <h1>Технології<br>твого<br>майбутнього.</h1>
+                    <p>Відкрий новий рівень можливостей разом із нами.</p>
+                    <button class="primary-button" type="button">Переглянути каталог ↗</button>
+                </div>
+                <span class="hero-emoji" aria-hidden="true">🎧</span>
+            </article>
+            <div class="promo-stack">
+                <article class="promo-card audio-promo">
+                    <div><p>НОВИНКИ</p><h2>Звук без меж</h2><span>Від 1250 ₴</span></div>
+                    <span aria-hidden="true">🔊</span>
+                </article>
+                <article class="promo-card gaming-promo">
+                    <div><p>ВИГІДНО</p><h2>Ігрова зона</h2><span>До 40% знижки</span></div>
+                    <span aria-hidden="true">🎮</span>
+                </article>
+            </div>
+        </section>
+
+        <section class="benefits" aria-label="Переваги магазину">
+            <div class="benefit"><span>🚚</span>Швидка доставка</div>
+            <div class="benefit"><span>🛡️</span>Гарантія якості</div>
+            <div class="benefit"><span>💳</span>Зручна оплата</div>
+            <div class="benefit"><span>🎧</span>Підтримка клієнтів</div>
+        </section>
+
+        <section class="store-section" aria-labelledby="categories-title">
+            <div class="section-heading">
+                <div><p class="section-kicker">ОБИРАЙ НАЙКРАЩЕ</p><h2 id="categories-title">Категорії товарів</h2></div>
+                <span class="section-link">Всі категорії ↗</span>
+            </div>
+            <div class="category-grid">
+                <article class="category-card"><span>💻</span><p>Ноутбуки</p></article>
+                <article class="category-card"><span>📱</span><p>Смартфони</p></article>
+                <article class="category-card"><span>🎧</span><p>Аудіо</p></article>
+                <article class="category-card"><span>⌨️</span><p>Аксесуари</p></article>
+                <article class="category-card"><span>🎮</span><p>Геймінг</p></article>
+                <article class="category-card"><span>📷</span><p>Камери</p></article>
+            </div>
+        </section>
+
+        <section class="store-section" aria-labelledby="products-title">
+            <div class="section-heading">
+                <div><p class="section-kicker">ПОПУЛЯРНІ ПРОПОЗИЦІЇ</p><h2 id="products-title">Хіти продажів 🔥</h2></div>
+                <span class="section-link">Дивитись усі ↗</span>
+            </div>
+            <div class="product-grid">
+                <article class="product-card" data-badge="NEW">
+                    <div class="product-image">🎧</div><h3>Навушники Sonic Pro</h3>
+                    <p class="rating">★★★★★ <span>(24)</span></p><strong>2 499 ₴</strong>
+                    <button type="button">До кошика +</button>
+                </article>
+                <article class="product-card" data-badge="NEW">
+                    <div class="product-image">⌨️</div><h3>Клавіатура RGB Pro</h3>
+                    <p class="rating">★★★★★ <span>(24)</span></p><strong>3 199 ₴</strong>
+                    <button type="button">До кошика +</button>
+                </article>
+                <article class="product-card" data-badge="SALE">
+                    <div class="product-image">🖱️</div><h3>Миша X Gaming</h3>
+                    <p class="rating">★★★★☆ <span>(24)</span></p><strong>1 199 ₴</strong>
+                    <button type="button">До кошика +</button>
+                </article>
+                <article class="product-card" data-badge="NEW">
+                    <div class="product-image">🎮</div><h3>Геймпад Controller X</h3>
+                    <p class="rating">★★★★★ <span>(24)</span></p><strong>2 899 ₴</strong>
+                    <button type="button">До кошика +</button>
+                </article>
+                <article class="product-card" data-badge="NEW">
+                    <div class="product-image">💻</div><h3>Ноутбук UltraBook 15</h3>
+                    <p class="rating">★★★★★ <span>(24)</span></p><strong>35 999 ₴</strong>
+                    <button type="button">До кошика +</button>
+                </article>
+                <article class="product-card" data-badge="SALE">
+                    <div class="product-image">📱</div><h3>Смартфон Neo X</h3>
+                    <p class="rating">★★★★☆ <span>(24)</span></p><strong>19 999 ₴</strong>
+                    <button type="button">До кошика +</button>
+                </article>
+                <article class="product-card" data-badge="NEW">
+                    <div class="product-image">🖥️</div><h3>Монітор Vision 27</h3>
+                    <p class="rating">★★★★★ <span>(24)</span></p><strong>8 499 ₴</strong>
+                    <button type="button">До кошика +</button>
+                </article>
+                <article class="product-card" data-badge="NEW">
+                    <div class="product-image">📷</div><h3>Камера Creator 4K</h3>
+                    <p class="rating">★★★★★ <span>(24)</span></p><strong>14 499 ₴</strong>
+                    <button type="button">До кошика +</button>
+                </article>
+            </div>
+        </section>
+
+        <section class="special-offer">
+            <div>
+                <p class="eyebrow">SPECIAL OFFER</p>
+                <h2>Зроби свій сетап ідеальним</h2>
+                <p>Добірка аксесуарів та техніки для роботи, навчання й ігор.</p>
+                <button class="primary-button" type="button">Відкрити пропозиції ↗</button>
+            </div>
+            <div class="offer-visual" aria-hidden="true"><span>💻</span><span>🎮</span></div>
+        </section>
+
+        <section class="store-section reviews-section" aria-labelledby="reviews-title">
+            <div class="section-heading">
+                <div><p class="section-kicker">НАШІ ПОКУПЦІ</p><h2 id="reviews-title">Відгуки клієнтів</h2></div>
+                <span class="section-link">Усі відгуки ↗</span>
+            </div>
+            <div class="review-grid">
+                <article class="review-card"><p class="rating">★★★★★</p><p>Швидко доставили, товар чудовий!</p><strong>♟ Олександр</strong></article>
+                <article class="review-card"><p class="rating">★★★★★</p><p>Гарна якість і зручне оформлення.</p><strong>♟ Марія</strong></article>
+                <article class="review-card"><p class="rating">★★★★★</p><p>Все супер, обов'язково замовлю ще.</p><strong>♟ Дмитро</strong></article>
+            </div>
+        </section>
+
+        <section class="newsletter">
+            <div><h2>Підписуйся на новини ✉</h2><p>Отримуй повідомлення про акції та нові товари.</p></div>
+            <form class="newsletter-form">
+                <label class="visually-hidden" for="newsletter-email">Ваша електронна пошта</label>
+                <input id="newsletter-email" type="email" placeholder="Ваш email">
+                <button type="button">Підписатися</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="store-footer">
+        <div class="footer-about"><a class="store-logo" href="#home">NEXUS<span>TECH.</span></a><p>Твій надійний магазин сучасної техніки.<br>Технології, що надихають.</p></div>
+        <div><h2>Магазин</h2><p>Каталог<br>Новинки<br>Акції</p></div>
+        <div><h2>Інформація</h2><p>Про нас<br>Доставка<br>Гарантія</p></div>
+        <div><h2>Контакти</h2><p>Підтримка<br>Соціальні мережі<br>Зворотний зв'язок</p></div>
+        <p class="copyright">© 2026 NEXUS TECH. Навчальний макет сайту.</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,147 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: #f3efe3;
+    color: #24241f;
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+.hero {
+    padding: 54px 20px 48px;
+    border-bottom: 5px solid #a43c2f;
+    background: #342a25;
+    color: #fffaf0;
+    text-align: center;
+}
+
+.eyebrow {
+    margin: 0 0 12px;
+    color: #d6c8a8;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.hero h1 {
+    margin: 0;
+    font-size: clamp(32px, 7vw, 62px);
+}
+
+.subtitle {
+    margin: 14px 0 0;
+    color: #eadfc7;
+    font-size: clamp(17px, 3vw, 23px);
+    font-style: italic;
+}
+
+main {
+    width: min(1000px, calc(100% - 32px));
+    margin: 36px auto 48px;
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(220px, 1fr);
+    gap: 28px;
+}
+
+.profile,
+.info {
+    border: 1px solid #d5cbb2;
+    background: #fffdf7;
+    box-shadow: 0 12px 30px rgb(77, 61, 43 / 10%);
+}
+
+.profile {
+    padding: 32px clamp(20px, 5vw, 56px);
+}
+
+.poem + .poem {
+    margin-top: 36px;
+    padding-top: 28px;
+    border-top: 1px solid #e2dac7;
+}
+
+h2,
+h3 {
+    color: #743428;
+}
+
+h2 {
+    margin: 0 0 18px;
+}
+
+h3 {
+    margin-top: 26px;
+}
+
+.stanza {
+    margin: 18px 0;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.stanza p {
+    margin: 0;
+}
+
+blockquote {
+    margin: 12px 0 0;
+    padding: 18px 24px;
+    border-left: 4px solid #a43c2f;
+    background: #f7f1df;
+    line-height: 1.7;
+}
+
+mark {
+    background: #ffe36e;
+}
+
+.info {
+    align-self: start;
+    padding: 24px;
+}
+
+.info h2 {
+    margin-top: 10px;
+    font-size: 21px;
+}
+
+.info h2:not(:first-child) {
+    margin-top: 32px;
+}
+
+.info a {
+    display: inline-block;
+    color: #205f86;
+    line-height: 1.5;
+}
+
+.info a:focus-visible,
+.info a:hover {
+    color: #a43c2f;
+}
+
+footer {
+    padding: 22px 16px;
+    border-top: 1px solid #d5cbb2;
+    background: #342a25;
+    color: #eadfc7;
+    text-align: center;
+}
+
+footer p {
+    margin: 0;
+}
+
+@media (max-width: 700px) {
+    main {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        padding: 42px 16px 38px;
+    }
+}

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f5f7fb">
+    <title>JavaScript — Домашня робота 01</title>
+    <link rel="stylesheet" href="style11.css">
+</head>
+<body>
+    <header class="page-header">
+        <p class="eyebrow">WEB DEVELOPMENT / УРОК 01</p>
+        <h1>Вступ до JavaScript</h1>
+        <p>П’ять невеликих вправ на події, DOM і взаємодію зі сторінкою.</p>
+    </header>
+
+    <main>
+        <section class="task-card">
+            <p class="task-number">ЗАВДАННЯ 01</p>
+            <h2>Кнопки повідомлень</h2>
+            <p>Натисніть кнопку, щоб побачити повідомлення.</p>
+            <div class="button-row">
+                <button class="button button-primary" type="button" data-message="Вітаємо! Радий вас бачити.">Привітання</button>
+                <button class="button" type="button" data-message="Чим можемо допомогти?">Допомога</button>
+                <button class="button" type="button" data-message="Зв’яжіться з нами: hello@example.com">Контакти</button>
+            </div>
+        </section>
+
+        <section class="task-card">
+            <p class="task-number">ЗАВДАННЯ 02</p>
+            <h2>Статус користувача</h2>
+            <p>Поточний статус: <strong id="user-status" class="status status-offline" aria-live="polite">Офлайн</strong></p>
+            <div class="button-row">
+                <button id="online-button" class="button button-primary" type="button">Онлайн</button>
+                <button id="offline-button" class="button" type="button">Офлайн</button>
+            </div>
+        </section>
+
+        <section class="task-card">
+            <p class="task-number">ЗАВДАННЯ 03</p>
+            <h2>Керування освітленням</h2>
+            <div id="light-panel" class="light-panel" role="img" aria-label="Освітлення вимкнено"></div>
+            <div class="button-row">
+                <button id="light-on" class="button button-primary" type="button">Увімкнути</button>
+                <button id="light-off" class="button" type="button">Вимкнути</button>
+            </div>
+        </section>
+
+        <section class="task-card">
+            <p class="task-number">ЗАВДАННЯ 04</p>
+            <h2>Інтерактивна мозаїка</h2>
+            <p>Натискайте на клітинки, щоб зафарбувати їх синім.</p>
+            <table class="mosaic" aria-label="Мозаїка 6 на 6">
+                <tbody id="mosaic-grid"></tbody>
+            </table>
+        </section>
+
+        <section class="task-card">
+            <p class="task-number">ЗАВДАННЯ 05</p>
+            <h2>Калькулятор площі</h2>
+            <form id="area-form" class="area-form">
+                <label for="width">Ширина</label>
+                <input id="width" name="width" type="number" min="0" step="any" placeholder="Наприклад, 5" required>
+                <label for="length">Довжина</label>
+                <input id="length" name="length" type="number" min="0" step="any" placeholder="Наприклад, 8" required>
+                <button class="button button-primary" type="submit">Розрахувати</button>
+            </form>
+            <p class="area-result" aria-live="polite">Площа: <output id="area-result">—</output></p>
+        </section>
+    </main>
+
+    <footer>JavaScript / Домашня робота 01</footer>
+    <script src="script11.js"></script>
+</body>
+</html>

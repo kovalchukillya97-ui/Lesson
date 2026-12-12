@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Практична робота — JavaScript: LocalStorage</title>
+</head>
+<body>
+    <header>
+        <h1>JavaScript: LocalStorage</h1>
+        <p>Практична робота. Дані зберігаються у браузері та відновлюються після перезавантаження сторінки.</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>01. Ім’я користувача</h2>
+            <form id="name-form">
+                <label for="user-name">Ваше ім’я:</label>
+                <input id="user-name" name="name" type="text" autocomplete="given-name">
+                <button type="submit">Зберегти ім’я</button>
+                <button id="delete-name" type="button">Видалити ім’я</button>
+            </form>
+            <p id="greeting" aria-live="polite"></p>
+        </section>
+
+        <section>
+            <h2>02. Колір сторінки</h2>
+            <label for="page-color">Оберіть колір фону:</label>
+            <input id="page-color" type="color" value="#ffffff">
+            <button id="apply-color" type="button">Застосувати колір</button>
+        </section>
+
+        <section>
+            <h2>03. Лічильник натискань</h2>
+            <p>Поточне число: <output id="counter" aria-live="polite">0</output></p>
+            <button id="decrease-counter" type="button">Зменшити</button>
+            <button id="increase-counter" type="button">Збільшити</button>
+            <button id="reset-counter" type="button">Скинути</button>
+        </section>
+
+        <section>
+            <h2>04. Список покупок</h2>
+            <form id="shopping-form">
+                <label for="item-name">Назва товару:</label>
+                <input id="item-name" name="item" type="text">
+                <button type="submit">Додати товар</button>
+                <button id="clear-shopping-list" type="button">Очистити список</button>
+            </form>
+            <div id="shopping-list"></div>
+        </section>
+
+        <section>
+            <h2>05. Кольорова таблиця 5 × 5</h2>
+            <p>Оберіть колір, а потім натискайте на клітинки таблиці.</p>
+            <div id="paint-colors" aria-label="Вибір кольору">
+                <button type="button" data-color="#e74c3c" aria-label="Червоний">Червоний</button>
+                <button type="button" data-color="#2ecc71" aria-label="Зелений">Зелений</button>
+                <button type="button" data-color="#3498db" aria-label="Синій">Синій</button>
+            </div>
+            <table>
+                <caption>Таблиця для малювання</caption>
+                <tbody id="color-grid"></tbody>
+            </table>
+            <button id="clear-grid" type="button">Очистити таблицю</button>
+        </section>
+    </main>
+
+    <script src="script10.js"></script>
+</body>
+</html>

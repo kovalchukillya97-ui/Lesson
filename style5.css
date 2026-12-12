@@ -1,0 +1,36 @@
+* {
+    color: white;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #070707;
+}
+
+#container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+#container > button {
+    width: 200px;
+    height: 100px;
+    border-radius: 10px;
+    border: 0;
+    background-color: #212121;
+    margin: 20px auto 0;
+    font: inherit;
+    cursor: pointer;
+    transition: background-color 200ms ease;
+}
+
+#container > button.selected {
+    background-color: #2563eb;
+}
+
+#container > button:focus-visible {
+    outline: 2px solid white;
+    outline-offset: 3px;
+}
